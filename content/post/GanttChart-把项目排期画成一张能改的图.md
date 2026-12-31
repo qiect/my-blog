@@ -1,6 +1,6 @@
 ---
 title: "GanttChart：项目排期这件事，别再拿 Excel 画格子了"
-date: 2026-12-31T10:00:00+08:00
+date: 2026-06-09T10:00:00+08:00
 draft: false
 summary: "一个在线甘特图编辑器，可视化拖拽和 Mermaid 代码双模式，支持多种主题、导出 PNG/SVG/PDF。"
 tags: ["开源项目", "甘特图", "前端"]
