@@ -39,12 +39,13 @@ type: "readme"
 - [Chet.Utils](https://qiect.github.io/Chet.Utils/) - 通用工具类库
 - [Chet.Security](https://qiect.github.io/Chet.Security/) - C# 安全与加密工具类库
 - [DesignPattern](https://qiect.github.io/DesignPattern/) - 设计模式示例
+- [GanttChart](https://qiect.github.io/GanttChart/) - 在线甘特图编辑器
 - [GisTools](https://qiect.github.io/GisTools/) - GIS 工具集
 - [LinuxRef](https://qiect.github.io/LinuxRef/) - Linux 参考手册
 - [TypeScriptRef](https://qiect.github.io/TypeScriptRef/) - TypeScript 参考手册
 - [NoteMark](https://chetapp.top/notemark/) - 让 OneNote 原生支持 Markdown
 - [tttnav](https://qiect.github.io/tttnav/) - 一颗跳跳糖网址导航
-- 国学经典听读 - 微信小程序
+- 古文诗词伴读助手 - 微信小程序
 
 ---
 
