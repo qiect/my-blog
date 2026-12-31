@@ -1,0 +1,8 @@
+/* 竖版长截图：居中显示并限制宽度，避免撑满正文 */
+.markdown-body img[alt="古文诗词伴读助手小程序"] {
+  display: block;
+  width: 320px;
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem auto;
+}
