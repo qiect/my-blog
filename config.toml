@@ -21,6 +21,7 @@ pygmentsUseClasses = true
   userStatusEmoji = "👋"
   enableGitalk = true
   enableSearch = true
+  custom_css = ["css/custom.css"]
 
   [params.gitalk]
     clientID = "{{ GITALK_CLIENT_ID }}"
