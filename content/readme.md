@@ -45,7 +45,7 @@ type: "readme"
 - [TypeScriptRef](https://qiect.github.io/TypeScriptRef/) - TypeScript 参考手册
 - [NoteMark](https://chetapp.top/notemark/) - 让 OneNote 原生支持 Markdown
 - [tttnav](https://qiect.github.io/tttnav/) - 一颗跳跳糖网址导航
-- 国学经典听读 - 微信小程序
+- 古文诗词伴读助手 - 微信小程序
 
 ---
 
