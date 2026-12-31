@@ -39,6 +39,7 @@ type: "readme"
 - [Chet.Utils](https://qiect.github.io/Chet.Utils/) - 通用工具类库
 - [Chet.Security](https://qiect.github.io/Chet.Security/) - C# 安全与加密工具类库
 - [DesignPattern](https://qiect.github.io/DesignPattern/) - 设计模式示例
+- [GanttChart](https://qiect.github.io/GanttChart/) - 在线甘特图编辑器
 - [GisTools](https://qiect.github.io/GisTools/) - GIS 工具集
 - [LinuxRef](https://qiect.github.io/LinuxRef/) - Linux 参考手册
 - [TypeScriptRef](https://qiect.github.io/TypeScriptRef/) - TypeScript 参考手册
